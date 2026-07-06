@@ -1,0 +1,21 @@
+[project]
+name = "tsq-retrieval"
+version = "0.1.0"
+description = "Minimal falsifiable experiment: is TSQ's ternary zero band worth its keep for compressed retrieval?"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Haelio Tang" }]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "scikit-learn>=1.3"]
+
+[project.optional-dependencies]
+embed = ["model2vec>=0.3"]
+ann = ["faiss-cpu>=1.7"]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

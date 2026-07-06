@@ -1,0 +1,179 @@
+{
+  "dim": 256,
+  "float_full_ndcg@10": 0.506395439554424,
+  "gates": {
+    "G1_near_optimal": {
+      "best_alpha": 0.3,
+      "best_ndcg": 0.4572538335700614,
+      "pass": false,
+      "prod_ndcg": 0.4455776092750521,
+      "ratio": 0.9744644583866124,
+      "threshold": 0.99
+    },
+    "G2_not_dominated": {
+      "dominator_alphas": [
+        0.3,
+        0.4
+      ],
+      "pass": false
+    }
+  },
+  "k_primary": 10,
+  "n_queries_scored": 300,
+  "points": [
+    {
+      "alpha": 0.0,
+      "is_production": false,
+      "ndcg@10": 0.4061697187087052,
+      "ndcg@10_ci95": [
+        0.3591649034788775,
+        0.45543276590666026
+      ],
+      "retention": 0.8020801274713154,
+      "sparse_bytes_per_vec": 288,
+      "sparsity": 0.0,
+      "two_stage_recovery@50": 0.9851716846487907
+    },
+    {
+      "alpha": 0.05,
+      "is_production": false,
+      "ndcg@10": 0.41788702632315083,
+      "ndcg@10_ci95": [
+        0.3708493299860781,
+        0.466673976936851
+      ],
+      "retention": 0.8252187790056887,
+      "sparse_bytes_per_vec": 273,
+      "sparsity": 0.053738544136421665,
+      "two_stage_recovery@50": 0.9987528407618312
+    },
+    {
+      "alpha": 0.1,
+      "is_production": false,
+      "ndcg@10": 0.43408285708993577,
+      "ndcg@10_ci95": [
+        0.3859173869584841,
+        0.48350412844654067
+      ],
+      "retention": 0.8572013552726385,
+      "sparse_bytes_per_vec": 258,
+      "sparsity": 0.10709950072952763,
+      "two_stage_recovery@50": 0.985384236978026
+    },
+    {
+      "alpha": 0.15,
+      "is_production": false,
+      "ndcg@10": 0.43444788229276243,
+      "ndcg@10_ci95": [
+        0.3857977326747212,
+        0.4842563770351963
+      ],
+      "retention": 0.8579221856244045,
+      "sparse_bytes_per_vec": 242,
+      "sparsity": 0.15974874042494985,
+      "two_stage_recovery@50": 1.001272978192092
+    },
+    {
+      "alpha": 0.2222222222222222,
+      "is_production": true,
+      "ndcg@10": 0.4455776092750521,
+      "ndcg@10_ci95": [
+        0.3977593588536567,
+        0.49353427321218835
+      ],
+      "retention": 0.8799005174041745,
+      "sparse_bytes_per_vec": 221,
+      "sparsity": 0.23396250341966077,
+      "two_stage_recovery@50": 1.0001608738827645
+    },
+    {
+      "alpha": 0.3,
+      "is_production": false,
+      "ndcg@10": 0.4572538335700614,
+      "ndcg@10_ci95": [
+        0.40961851438192937,
+        0.5052579233719526
+      ],
+      "retention": 0.9029580400099926,
+      "sparse_bytes_per_vec": 200,
+      "sparsity": 0.3101496956501915,
+      "two_stage_recovery@50": 1.0116454839179816
+    },
+    {
+      "alpha": 0.4,
+      "is_production": false,
+      "ndcg@10": 0.4486010873704648,
+      "ndcg@10_ci95": [
+        0.4005496546077299,
+        0.4970391232964775
+      ],
+      "retention": 0.885871104536778,
+      "sparse_bytes_per_vec": 173,
+      "sparsity": 0.40097089868685026,
+      "two_stage_recovery@50": 1.0088934164800494
+    },
+    {
+      "alpha": 0.55,
+      "is_production": false,
+      "ndcg@10": 0.44105077916110474,
+      "ndcg@10_ci95": [
+        0.3926940250661636,
+        0.49021101281432117
+      ],
+      "retention": 0.8709611989183476,
+      "sparse_bytes_per_vec": 139,
+      "sparsity": 0.5208748917107423,
+      "two_stage_recovery@50": 0.999268342783863
+    },
+    {
+      "alpha": 0.75,
+      "is_production": false,
+      "ndcg@10": 0.4301715335824427,
+      "ndcg@10_ci95": [
+        0.382495413407959,
+        0.4794027206875036
+      ],
+      "retention": 0.8494775031168319,
+      "sparse_bytes_per_vec": 102,
+      "sparsity": 0.648167489285063,
+      "two_stage_recovery@50": 1.0077976204938035
+    },
+    {
+      "alpha": 1.0,
+      "is_production": false,
+      "ndcg@10": 0.38582056074193255,
+      "ndcg@10_ci95": [
+        0.3388233351476665,
+        0.43392859252761046
+      ],
+      "retention": 0.7618958043567987,
+      "sparse_bytes_per_vec": 69,
+      "sparsity": 0.7619965974375342,
+      "two_stage_recovery@50": 0.9636928932972476
+    }
+  ],
+  "prereg_sha256": "8d04a58e66b6bf601f9e45a2b70493c9893bebbd985697044adb0851951508c8",
+  "production_alpha": 0.2222222222222222,
+  "sanity": {
+    "alpha0_approx_sign": {
+      "alpha0_ndcg": 0.4061697187087052,
+      "pass": true,
+      "sign_ndcg": 0.4061697187087052
+    },
+    "baseline_ballpark": {
+      "pass": true,
+      "range": [
+        0.45,
+        0.8
+      ],
+      "value": 0.506395439554424
+    },
+    "sparsity_monotonic_in_alpha": {
+      "pass": true
+    }
+  },
+  "sign_ndcg@10": 0.4061697187087052,
+  "single_stage_retention_escape_alpha": null,
+  "source": "beir/scifact via model2vec potion-base-8M",
+  "verdict": "PRINCIPLED_THRESHOLD_SUBOPTIMAL"
+}

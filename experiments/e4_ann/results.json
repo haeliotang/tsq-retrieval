@@ -1,0 +1,148 @@
+{
+  "ann_ns": [
+    50,
+    100
+  ],
+  "compressed_index_bytes_per_vec": {
+    "_n": 5183,
+    "float_flat": 1024,
+    "int8_sq8": 256,
+    "sign_binary": 32,
+    "tsq_ternary": null
+  },
+  "dataset": "scifact",
+  "dim": 256,
+  "float_full_ndcg@10": 0.506395439554424,
+  "gates": {
+    "G1_win_survives": {
+      "first_passing_n": 50,
+      "pass": true,
+      "recovery_by_n": {
+        "50": 0.9857280032465465,
+        "100": 0.9775450007847741
+      },
+      "threshold": 0.95
+    },
+    "G2_recall_fidelity": {
+      "ann_over_exact": 0.9978323699421965,
+      "n": 50,
+      "pass": true,
+      "threshold": 0.95
+    },
+    "G3_latency_descriptive": {
+      "brute_force_mean_query_ms": 0.08849440841004252,
+      "gating": false,
+      "hnsw_mean_query_ms": 0.0849823475194474,
+      "speedup": 1.0413269460436054
+    }
+  },
+  "hnsw_params": {
+    "M": 32,
+    "efConstruction": 200,
+    "efSearch": 64
+  },
+  "k_primary": 10,
+  "n_queries_scored": 300,
+  "prereg_sha256": "76cb7ed2e5ba8eaa36e7199309c0688e49c29325e17103c5d03aec297f318242",
+  "sanity": {
+    "ann_le_exact_recall": {
+      "pass": true
+    },
+    "baseline_ballpark": {
+      "pass": true,
+      "range": [
+        0.45,
+        0.8
+      ],
+      "value": 0.506395439554424
+    }
+  },
+  "source": "beir/scifact via model2vec potion-base-8M",
+  "stages": {
+    "float": {
+      "build_ms": 577.7193340472877,
+      "by_n": {
+        "100": {
+          "ann_first_stage_recall@n": 0.8312222222222222,
+          "exact_first_stage_recall@n": 0.859,
+          "mean_query_ms": 0.0751287614305814,
+          "n": 100,
+          "ndcg@10": 0.5038615359119993,
+          "recovery": 0.9949961957701391
+        },
+        "50": {
+          "ann_first_stage_recall@n": 0.783888888888889,
+          "exact_first_stage_recall@n": 0.8072222222222223,
+          "mean_query_ms": 0.06178000941872597,
+          "n": 50,
+          "ndcg@10": 0.5038615359119993,
+          "recovery": 0.9949961957701391
+        }
+      }
+    },
+    "int8": {
+      "build_ms": 579.9622079357505,
+      "by_n": {
+        "100": {
+          "ann_first_stage_recall@n": 0.8312222222222222,
+          "exact_first_stage_recall@n": 0.859,
+          "mean_query_ms": 0.07336399052292109,
+          "n": 100,
+          "ndcg@10": 0.5038615359119993,
+          "recovery": 0.9949961957701391
+        },
+        "50": {
+          "ann_first_stage_recall@n": 0.783888888888889,
+          "exact_first_stage_recall@n": 0.8072222222222223,
+          "mean_query_ms": 0.06045071563373009,
+          "n": 50,
+          "ndcg@10": 0.5038615359119993,
+          "recovery": 0.9949961957701391
+        }
+      }
+    },
+    "sign": {
+      "build_ms": 694.1373329609632,
+      "by_n": {
+        "100": {
+          "ann_first_stage_recall@n": 0.7467777777777778,
+          "exact_first_stage_recall@n": 0.7684444444444445,
+          "mean_query_ms": 0.10219818524395426,
+          "n": 100,
+          "ndcg@10": 0.49461433174592545,
+          "recovery": 0.9767353595860485
+        },
+        "50": {
+          "ann_first_stage_recall@n": 0.6991111111111111,
+          "exact_first_stage_recall@n": 0.7124444444444445,
+          "mean_query_ms": 0.07255559088662267,
+          "n": 50,
+          "ndcg@10": 0.49111344054418,
+          "recovery": 0.9698220050644797
+        }
+      }
+    },
+    "tsq": {
+      "build_ms": 653.5990831907839,
+      "by_n": {
+        "100": {
+          "ann_first_stage_recall@n": 0.818,
+          "exact_first_stage_recall@n": 0.8346666666666666,
+          "mean_query_ms": 0.0849823475194474,
+          "n": 100,
+          "ndcg@10": 0.49502433035663546,
+          "recovery": 0.9775450007847741
+        },
+        "50": {
+          "ann_first_stage_recall@n": 0.7672222222222221,
+          "exact_first_stage_recall@n": 0.7688888888888888,
+          "mean_query_ms": 0.07071945273006956,
+          "n": 50,
+          "ndcg@10": 0.49916816548513965,
+          "recovery": 0.9857280032465465
+        }
+      }
+    }
+  },
+  "verdict": "ANN_SURVIVES"
+}

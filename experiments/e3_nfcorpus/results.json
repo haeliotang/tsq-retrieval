@@ -1,0 +1,94 @@
+{
+  "dataset": "nfcorpus",
+  "dim": 256,
+  "gates": {
+    "G1_retention": {
+      "pass": false,
+      "threshold": 0.95,
+      "value": 0.9156399658411652
+    },
+    "G2_beat_sign": {
+      "diff_ci95": [
+        0.00806518579027825,
+        0.030190460592478482
+      ],
+      "diff_point": 0.019058380175561936,
+      "margin": 0.01,
+      "pass": true
+    },
+    "G3_materiality": {
+      "pass": true,
+      "ratio": 0.05078125,
+      "threshold": 0.25
+    }
+  },
+  "k_primary": 10,
+  "methods": {
+    "float32": {
+      "bytes_per_vector": 1024,
+      "ndcg@10": 0.2433591058212391,
+      "ndcg@10_ci95": [
+        0.21413980362933965,
+        0.27342925765384507
+      ],
+      "recall@10": 0.10837945000151142,
+      "recall@100": 0.2381864396940626,
+      "sparsity": null
+    },
+    "int8": {
+      "bytes_per_vector": 260,
+      "ndcg@10": 0.24383983182153096,
+      "ndcg@10_ci95": [
+        0.2144230499884499,
+        0.27397943502735295
+      ],
+      "recall@10": 0.10845170513123294,
+      "recall@100": 0.23720488549093663,
+      "sparsity": null
+    },
+    "sign": {
+      "bytes_per_vector": 32,
+      "ndcg@10": 0.20377094316573394,
+      "ndcg@10_ci95": [
+        0.17575879219711582,
+        0.23297426309432037
+      ],
+      "recall@10": 0.08996281308760577,
+      "recall@100": 0.19148204389605802,
+      "sparsity": 0.0
+    },
+    "tsq": {
+      "bytes_per_vector": 52,
+      "ndcg@10": 0.22282932334129588,
+      "ndcg@10_ci95": [
+        0.19395200130604592,
+        0.25250369845297527
+      ],
+      "recall@10": 0.09698016564230592,
+      "recall@100": 0.22285939364236657,
+      "sparsity": 0.2393071837082912
+    }
+  },
+  "n_queries_scored": 323,
+  "prereg_sha256": "c26853007db638114dd491d045ce7dcc8b59f5be1591a47e4d1cf341e29bc3f4",
+  "sanity": {
+    "baseline_ballpark": {
+      "pass": true,
+      "range": [
+        0.15,
+        0.45
+      ],
+      "value": 0.2433591058212391
+    },
+    "sparsity_sane": {
+      "pass": true,
+      "range": [
+        0.1,
+        0.3
+      ],
+      "value": 0.2393071837082912
+    }
+  },
+  "source": "beir/nfcorpus via model2vec potion-base-8M",
+  "verdict": "NULL_inconclusive"
+}

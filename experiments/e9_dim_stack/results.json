@@ -1,0 +1,121 @@
+{
+  "baseline_raw_ternary": {
+    "bytes_per_vec": 52,
+    "compression_x": 19.692307692307693,
+    "dim": 256,
+    "first_stage_recall@50": 0.7705555555555555,
+    "scheme": "raw_ternary_full",
+    "single_ndcg@10": 0.4455776092750521,
+    "two_stage_recovery@50": 1.0001608738827645
+  },
+  "corpus_n": 5183,
+  "float_full_ndcg@10": 0.506395439554424,
+  "full_dim": 256,
+  "gates": {
+    "G1_stacks_usefully": {
+      "best_stack_compression_x": 19.965361321145092,
+      "best_stack_dim": 128,
+      "pass": true
+    },
+    "G2_monotone_safety": {
+      "pass": true
+    }
+  },
+  "k_primary": 10,
+  "max_compression_at_recovery_0.95": 19.965361321145092,
+  "n_queries_scored": 300,
+  "pca_points": [
+    {
+      "compression_x": 9.982680660572546,
+      "dim": 256,
+      "explained_variance": 1.0,
+      "first_stage_recall@50": 0.762,
+      "packed_bytes": 52,
+      "pca_overhead_amortized": 50.57765772718503,
+      "resident_bytes_per_vec": 102.57765772718503,
+      "single_ndcg@10": 0.4889808755531805,
+      "sparsity": 0.2833263493633031,
+      "two_stage_recovery@50": 1.0131032919686251
+    },
+    {
+      "compression_x": 19.965361321145092,
+      "dim": 128,
+      "explained_variance": 0.8907202202872311,
+      "first_stage_recall@50": 0.6940555555555555,
+      "packed_bytes": 26,
+      "pca_overhead_amortized": 25.288828863592514,
+      "resident_bytes_per_vec": 51.288828863592514,
+      "single_ndcg@10": 0.4103899186057783,
+      "sparsity": 0.22717749131776963,
+      "two_stage_recovery@50": 0.9729239468860904
+    },
+    {
+      "compression_x": 26.278901190311146,
+      "dim": 96,
+      "explained_variance": 0.8243704636906857,
+      "first_stage_recall@50": 0.6386111111111111,
+      "packed_bytes": 20,
+      "pca_overhead_amortized": 18.966621647694385,
+      "resident_bytes_per_vec": 38.96662164769438,
+      "single_ndcg@10": 0.32218825675082724,
+      "sparsity": 0.21774109267477007,
+      "two_stage_recovery@50": 0.9189687208978579
+    },
+    {
+      "compression_x": 39.930722642290185,
+      "dim": 64,
+      "explained_variance": 0.7217679621157631,
+      "first_stage_recall@50": 0.536,
+      "packed_bytes": 13,
+      "pca_overhead_amortized": 12.644414431796257,
+      "resident_bytes_per_vec": 25.644414431796257,
+      "single_ndcg@10": 0.2516339381309574,
+      "sparsity": 0.2091271946748987,
+      "two_stage_recovery@50": 0.828670438817343
+    },
+    {
+      "compression_x": 52.55780238062229,
+      "dim": 48,
+      "explained_variance": 0.6485077466271265,
+      "first_stage_recall@50": 0.48116666666666663,
+      "packed_bytes": 10,
+      "pca_overhead_amortized": 9.483310823847193,
+      "resident_bytes_per_vec": 19.48331082384719,
+      "single_ndcg@10": 0.195461534811039,
+      "sparsity": 0.20429770403241365,
+      "two_stage_recovery@50": 0.7492105690071242
+    },
+    {
+      "compression_x": 76.86413995858014,
+      "dim": 32,
+      "explained_variance": 0.5499344404896357,
+      "first_stage_recall@50": 0.4068333333333334,
+      "packed_bytes": 7,
+      "pca_overhead_amortized": 6.322207215898128,
+      "resident_bytes_per_vec": 13.322207215898128,
+      "single_ndcg@10": 0.15299918855692266,
+      "sparsity": 0.1990823364846614,
+      "two_stage_recovery@50": 0.6648891953213036
+    }
+  ],
+  "prereg_sha256": "463e57d9c2ace8610629bac67f84cdd504bd7d210d8797d6a54964511e7048c9",
+  "sanity": {
+    "baseline_ballpark": {
+      "pass": true,
+      "range": [
+        0.45,
+        0.8
+      ],
+      "value": 0.506395439554424
+    },
+    "baseline_reproduces_e2": {
+      "pass": true,
+      "value": 1.0001608738827645
+    },
+    "recovery_monotone_in_dim": {
+      "pass": true
+    }
+  },
+  "source": "beir/scifact via model2vec potion-base-8M",
+  "verdict": "COMPRESSION_STACKS"
+}

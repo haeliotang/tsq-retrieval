@@ -1,0 +1,94 @@
+{
+  "dataset": "scifact",
+  "dim": 512,
+  "gates": {
+    "G1_retention": {
+      "pass": false,
+      "threshold": 0.95,
+      "value": 0.9450398861496934
+    },
+    "G2_beat_sign": {
+      "diff_ci95": [
+        0.028771713463404232,
+        0.07375993685633198
+      ],
+      "diff_point": 0.05122999773331347,
+      "margin": 0.01,
+      "pass": true
+    },
+    "G3_materiality": {
+      "pass": true,
+      "ratio": 0.05029296875,
+      "threshold": 0.25
+    }
+  },
+  "k_primary": 10,
+  "methods": {
+    "float32": {
+      "bytes_per_vector": 2048,
+      "ndcg@10": 0.6330807830338065,
+      "ndcg@10_ci95": [
+        0.5871753292525812,
+        0.676682779396105
+      ],
+      "recall@10": 0.7948333333333334,
+      "recall@100": 0.9342222222222222,
+      "sparsity": null
+    },
+    "int8": {
+      "bytes_per_vector": 516,
+      "ndcg@10": 0.6330300297164663,
+      "ndcg@10_ci95": [
+        0.5871076934131165,
+        0.6764964484522547
+      ],
+      "recall@10": 0.7948333333333334,
+      "recall@100": 0.9342222222222222,
+      "sparsity": null
+    },
+    "sign": {
+      "bytes_per_vector": 64,
+      "ndcg@10": 0.5470565933885138,
+      "ndcg@10_ci95": [
+        0.4977720171604472,
+        0.5956398050665825
+      ],
+      "recall@10": 0.6788333333333334,
+      "recall@100": 0.8696666666666666,
+      "sparsity": 0.0
+    },
+    "tsq": {
+      "bytes_per_vector": 103,
+      "ndcg@10": 0.5982865911218272,
+      "ndcg@10_ci95": [
+        0.5507705959198439,
+        0.6454523881490168
+      ],
+      "recall@10": 0.7402222222222222,
+      "recall@100": 0.8986666666666667,
+      "sparsity": 0.2127702244437352
+    }
+  },
+  "n_queries_scored": 300,
+  "prereg_sha256": "98858339bd006f3094f9ebde66e282476dc2af6f5eb7a195975ae9149381960a",
+  "sanity": {
+    "baseline_ballpark": {
+      "pass": true,
+      "range": [
+        0.5,
+        0.9
+      ],
+      "value": 0.6330807830338065
+    },
+    "sparsity_sane": {
+      "pass": true,
+      "range": [
+        0.1,
+        0.3
+      ],
+      "value": 0.2127702244437352
+    }
+  },
+  "source": "beir/scifact via model2vec potion-retrieval-32M",
+  "verdict": "NULL_inconclusive"
+}

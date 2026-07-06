@@ -1,0 +1,117 @@
+{
+  "dim": 256,
+  "float_full_ndcg@10": 0.506395439554424,
+  "gates": {
+    "G1_asym_helps": {
+      "diff_ci95": [
+        -0.00605252329775106,
+        0.03437624300819892
+      ],
+      "diff_point": 0.014238578650482907,
+      "pass": false
+    },
+    "G2_escapes_null": {
+      "pass": false,
+      "retention": 0.9080180270385652,
+      "threshold": 0.95
+    }
+  },
+  "k_primary": 10,
+  "methods": {
+    "float": {
+      "bytes_per_vector": 1024,
+      "ndcg@10": 0.506395439554424,
+      "ndcg@10_ci95": [
+        0.45835694502275265,
+        0.5545720856707389
+      ],
+      "recall@10": 0.6617777777777778,
+      "recall@100": 0.859,
+      "retention": 1.0,
+      "two_stage_recovery@50": 1.0
+    },
+    "int8_asym": {
+      "bytes_per_vector": 260,
+      "ndcg@10": 0.5057228385325027,
+      "ndcg@10_ci95": [
+        0.45760972845601033,
+        0.5539271714054923
+      ],
+      "recall@10": 0.6551111111111111,
+      "recall@100": 0.859,
+      "retention": 0.9986717869684744,
+      "two_stage_recovery@50": 1.0
+    },
+    "sign_asym": {
+      "bytes_per_vector": 32,
+      "ndcg@10": 0.44596676738174135,
+      "ndcg@10_ci95": [
+        0.39933988613808474,
+        0.4939884394836198
+      ],
+      "recall@10": 0.6084444444444446,
+      "recall@100": 0.8128888888888889,
+      "retention": 0.8806690039984292,
+      "two_stage_recovery@50": 0.9926938833762742
+    },
+    "sign_sym": {
+      "bytes_per_vector": 32,
+      "ndcg@10": 0.40703290240795365,
+      "ndcg@10_ci95": [
+        0.3602140157537383,
+        0.45612090483524353
+      ],
+      "recall@10": 0.5392777777777779,
+      "recall@100": 0.7684444444444445,
+      "retention": 0.8037846919911064,
+      "two_stage_recovery@50": 0.9882950692072413
+    },
+    "tsq_asym": {
+      "bytes_per_vector": 52,
+      "ndcg@10": 0.4598161879255351,
+      "ndcg@10_ci95": [
+        0.41185859177720974,
+        0.5087763188956868
+      ],
+      "recall@10": 0.5944444444444444,
+      "recall@100": 0.8435555555555555,
+      "retention": 0.9080180270385652,
+      "two_stage_recovery@50": 1.0016458956940184
+    },
+    "tsq_sym": {
+      "bytes_per_vector": 52,
+      "ndcg@10": 0.4455776092750521,
+      "ndcg@10_ci95": [
+        0.3977593588536567,
+        0.49353427321218835
+      ],
+      "recall@10": 0.5908333333333333,
+      "recall@100": 0.8346666666666666,
+      "retention": 0.8799005174041745,
+      "two_stage_recovery@50": 1.0001608738827645
+    }
+  },
+  "n_queries_scored": 300,
+  "prereg_sha256": "7b789a282162588bc0ebe3369e2f7a54d97165bfe8b9825585abaae1e33efa91",
+  "sanity": {
+    "asym_ge_sym": {
+      "pass": true
+    },
+    "baseline_ballpark": {
+      "pass": true,
+      "range": [
+        0.45,
+        0.8
+      ],
+      "value": 0.506395439554424
+    },
+    "sym_reproduces_e1": {
+      "expected": 0.4456,
+      "pass": true,
+      "value": 0.4455776092750521
+    }
+  },
+  "source": "beir/scifact via model2vec potion-base-8M",
+  "tsq_sparsity": 0.23507440189079684,
+  "verdict": "NO_ASYMMETRIC_BENEFIT"
+}
